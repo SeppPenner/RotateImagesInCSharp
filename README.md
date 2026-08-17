@@ -1,7 +1,7 @@
 RotateImagesInCSharp
 ===============
 
-Kind of a 'library' for CSharp (.Net with WPF) on how to rotate images based on the 'orientation' EXIF tag.
+Kind of a 'library' for CSharp (.Net with System.Drawing) on how to rotate images based on the 'orientation' EXIF tag.
 
 [![GitHub issues](https://img.shields.io/github/issues/SeppPenner/RotateImagesInCSharp.svg)](https://github.com/SeppPenner/RotateImagesInCSharp/issues)
 [![GitHub forks](https://img.shields.io/github/forks/SeppPenner/RotateImagesInCSharp.svg)](https://github.com/SeppPenner/RotateImagesInCSharp/network)

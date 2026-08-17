@@ -135,9 +135,6 @@ Do not silently "clean up" these, they are existing behaviour:
 - **`RuntimeIdentifiers` is set to `win-x64`** in the main project. It has no effect on an ordinary
   build, it only makes `dotnet publish -r win-x64` work without further arguments. Note the plural
   property name with a single value.
-- **The README describes the wrong technology.** It says ".Net with WPF", but nothing here uses WPF
-  or WinForms, only `System.Drawing`. The linked MSDN page is about the GDI+ property tags, which is
-  the part that is actually true.
 - **The changelog skips version 1.0.1.0.** Tag `1.0.1` exists, an entry for it does not, and the two
   oldest entries both carry the version 1.0.0.0 with different dates. Do not renumber the history to
   repair that.
