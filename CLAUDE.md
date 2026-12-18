@@ -49,7 +49,7 @@ dotnet build src/RotateImagesInCSharp.sln
 dotnet test src/RotateImagesInCSharp.sln
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting. The `-windows`
+- Single target framework `net11.0-windows` in both projects, no multi-targeting. The `-windows`
   suffix is required, not cosmetic: `System.Drawing.Common` is Windows only, and without it every
   call into it raises `CA1416`, which is an error here.
 - All build properties live directly in the two `.csproj` files and are duplicated there. There is
